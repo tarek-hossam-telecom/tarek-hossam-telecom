@@ -1,32 +1,33 @@
-# Hi there, I'm Tarek Hossam 
+# Tarek Hossam
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tarek-hossam-telecom&show_icons=true&theme=tokyonight" alt="Tarek's Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarek-hossam-telecom&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+I build **Arabic-first websites, online shops and digital menus for small businesses in Egypt.** Based in Alexandria.
 
-### About Me
-I am a **Telecommunications Student** at **WE Applied Technology School**. I bridge the gap between Telecom Infrastructure and AI software solutions.
+Hand-written HTML, CSS and JavaScript: no page builder, no bought template. Phone-first, light on a slow connection, Arabic and English side by side, and a cart that sends the order straight to the owner's WhatsApp.
 
--**Current Focus:** Developing [EsharaTalk EG](https://github.com/tarek-hossam-telecom/EsharaTalk-AI) (AI Sign Language Translator).
--  **Technical Expertise:** FTTX, Fiber Optics, and Cisco Networking.
--  **Passion:** Competitive Programming & Computer Vision.
--  **Leadership:** PR Specialist at Sawaeed Shabab Egypt.
+**Portfolio:** [tarek-hossam-telecom.github.io/portfolio-v2](https://tarek-hossam-telecom.github.io/portfolio-v2/) &nbsp;·&nbsp; **LinkedIn:** [in/tarek-hossam-telecom](https://www.linkedin.com/in/tarek-hossam-telecom)
 
----
+## Live work
 
-###  Tech Stack
-- **Languages:** `C++`, `Python`
-- **Libraries:** `OpenCV`, `MediaPipe`, `NumPy`
-- **Tools:** `Git`, `GitHub`, `Streamlit`
-- **Networking:** `Packet Tracer`, `Fiber Optics Splicing`
+| Project | What it is |
+| --- | --- |
+| **[Market Online](https://amazo-p5ip.onrender.com)** | Online store for a real client: catalogue, cart, checkout and an admin side. Node + MySQL, hosted on Render. |
+| **[ICON Gym](https://tarek-hossam-telecom.github.io/icon-gym/)** | Site for a 24/7 gym in Ibrahimia, Alexandria: plans, classes and a join form. |
+| **[3am Essa](https://tarek-hossam-telecom.github.io/am-essa/)** | 84-item charcoal-grill menu, two branches, prices taken from the restaurant's printed menu. |
+| **[Marroosh Cafe](https://tarek-hossam-telecom.github.io/marroosh/)** | Cafe menu with search, cart and WhatsApp ordering. |
+| **[Oh Donuts](https://tarek-hossam-telecom.github.io/oh-donuts/)** · **[Za Burger](https://tarek-hossam-telecom.github.io/za-burger/)** · **[Fi Raghif](https://tarek-hossam-telecom.github.io/fe-reghef/)** · **[Fatak](https://tarek-hossam-telecom.github.io/fatak/)** | Digital menus for restaurants and a bakery, each installable on a phone. |
+| **[Z-Level](https://tarek-hossam-telecom.github.io/)** | Engineering-learning platform: 28 tools, 13 interactive labs, an AI assistant and progress tracking. |
 
----
+The restaurant and cafe menus are previews built for the business; they go official once the owner signs off.
 
-### 📈 GitHub Activity
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tarek-hossam-telecom&theme=tokyonight)
+## What I work with
 
----
+`HTML` `CSS` `JavaScript` `Node.js` `Python` `Git` `GitHub Pages` `Render` `MySQL`
 
-### 📫 Connect with me
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/tarek-hossam-telecom)
+## Other work
+
+- **[EsharaTalk EG](https://github.com/tarek-hossam-telecom/EsharaTalk-AI)** — Egyptian Sign Language translator: hand tracking with MediaPipe, spoken Arabic output with gTTS. Work in progress.
+- **[portfolio](https://github.com/tarek-hossam-telecom/portfolio)** and **[portfolio-v2](https://github.com/tarek-hossam-telecom/portfolio-v2)** — my portfolio site, two versions.
+
+## Get in touch
+
+Open to building a site, shop or menu for your business. Fastest way: [LinkedIn](https://www.linkedin.com/in/tarek-hossam-telecom) or the contact form on my [portfolio](https://tarek-hossam-telecom.github.io/portfolio-v2/).
