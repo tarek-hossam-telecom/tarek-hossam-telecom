@@ -11,6 +11,7 @@ Hand-written HTML, CSS and JavaScript: no page builder, no bought template. Phon
 | Project | What it is |
 | --- | --- |
 | **[Market Online](https://amazo-p5ip.onrender.com)** | Online store for a real client: catalogue, cart, checkout and an admin side. Node + MySQL, hosted on Render. |
+| **[Hodoor](https://hodoor.onrender.com)** | Attendance system for training institutes, in Arabic: students, sessions, absence records and reports. Login-protected demo. |
 | **[ICON Gym](https://tarek-hossam-telecom.github.io/icon-gym/)** | Site for a 24/7 gym in Ibrahimia, Alexandria: plans, classes and a join form. |
 | **[3am Essa](https://tarek-hossam-telecom.github.io/am-essa/)** | 84-item charcoal-grill menu, two branches, prices taken from the restaurant's printed menu. |
 | **[Marroosh Cafe](https://tarek-hossam-telecom.github.io/marroosh/)** | Cafe menu with search, cart and WhatsApp ordering. |
